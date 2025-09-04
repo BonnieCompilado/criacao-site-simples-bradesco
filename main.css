@@ -1,0 +1,32 @@
+body {
+    font-family: monospace;
+}
+ul {
+    font-family: helvetica;
+}
+li {
+    list-style: circle;
+}
+.list {
+    list-style: square;
+}
+.light-theme {
+    --bg: var(--green);
+    --fontColor: var(--black);
+}
+.dark-theme {
+    --bg: var(--black);
+    --fontColor: var(--green);
+}
+:root {
+    --green: #00ff00;
+    --black: #000000;
+    --white: #ffffff;
+}
+* {
+    font-family: helvetica;
+    color: var(--fontColor);
+}
+body {
+    background-color: var(--bg);
+}
